@@ -15,7 +15,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | serveId     |Long| Y | 功能中心ID|
+    | serveId     |Long| Y | 服务ID|
     | startTime     |Date|  | 开始时间|
     | endTime     |Date|  | 结束时间|
 

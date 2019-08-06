@@ -37,6 +37,8 @@
   * [2.3.8 删除排期](_a_schedule_delete)
   * [2.3.9 修改排期](_a_schedule_update)
   * [2.3.10 服务发布和下架](_a_serve_publish)
+  * [2.3.11 排期详情列表](_a_schedule_detail_list)
+  * [2.3.12 取消排期详情](_a_schedule_detail_cancel)
 * [**2.4 文章**]()
   * [2.4.1 新增文章](_a_article_create)
   * [2.4.2 更新文章](_a_article_update)
