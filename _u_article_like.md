@@ -1,7 +1,7 @@
 ## :whale: 点赞文章
 
 * **功能说明**     
-    1. 用户点赞文章  
+    - 用户点赞文章  
 
 * **URL：** https://IP:PORT/user-api/v1/article/like
 

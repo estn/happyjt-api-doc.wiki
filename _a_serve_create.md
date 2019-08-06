@@ -1,7 +1,7 @@
 ## :tiger: 新增服务
 
 * **功能说明**     
-    1. 新增服务  
+    - 新增服务  
 
 * **URL：** https://IP:PORT/admin-api/v1/serve/create
 

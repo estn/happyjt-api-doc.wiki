@@ -1,7 +1,7 @@
 ## :tiger: 删除功能中心信息
 
 * **功能说明**     
-    1. 删除功能中心信息  
+    - 删除功能中心信息  
 
 * **URL：** https://IP:PORT/admin-api/v1/provider/delete
 

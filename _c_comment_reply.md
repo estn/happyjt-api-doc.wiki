@@ -1,7 +1,7 @@
 ## :honeybee: 回复评论
 
 * **功能说明**     
-    1. 回复评论    
+    - 回复评论    
 
 * **URL：** https://IP:PORT/customer-api/v1/comment/reply
 

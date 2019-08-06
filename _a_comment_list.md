@@ -1,8 +1,8 @@
 ## :tiger: 评论列表
 
 * **功能说明**     
-    1. 获取评论列表    
-    2. 如果targetId和commentType为空.  表示获取全部的评论列表    
+    - 获取评论列表    
+    - 如果targetId和commentType为空.  表示获取全部的评论列表    
 
 * **URL：** https://IP:PORT/admin-api/v1/comment/list
 
@@ -90,7 +90,7 @@
                     "commentType":"ARTICLE_ANNOUNCEMENT",
                     "score":5,
                     "content":"感觉不错哦",
-                    "images":"http://localhost:8080/file/happyjt/resources/1.png,http://localhost:8080/file/happyjt/resources/2.png",
+                    "images":"http://localhost:8080/file/happyjt/resources/-png,http://localhost:8080/file/happyjt/resources/2.png",
                     "commentTime":"2019-07-28 23:35:16",
                     "reply":"欢迎下次光临",
                     "replyTime":"2019-07-28 23:35:23",

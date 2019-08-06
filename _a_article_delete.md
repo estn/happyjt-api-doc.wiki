@@ -1,7 +1,7 @@
 ## :tiger: 删除文章
 
 * **功能说明**     
-    1. 删除文章  
+    - 删除文章  
 
 * **URL：** https://IP:PORT/admin-api/v1/article/delete
 

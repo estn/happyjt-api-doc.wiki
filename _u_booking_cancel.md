@@ -1,7 +1,7 @@
 ## :whale: 用户取消预订服务
 
 * **功能说明**     
-    1. 用户取消预定服务  
+    - 用户取消预定服务  
 
 * **URL：** https://IP:PORT/user-api/v1/booking/cancel
 

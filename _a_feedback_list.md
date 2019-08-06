@@ -1,8 +1,8 @@
 ## :tiger:  意见列表
 
 * **功能说明**     
-    1. 获取评论列表    
-    2. 如果targetId和commentType为空.  表示获取全部的评论列表    
+    - 获取评论列表    
+    - 如果targetId和commentType为空.  表示获取全部的评论列表    
 
 * **URL：** https://IP:PORT/admin-api/v1/feedback/list
 

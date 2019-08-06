@@ -1,8 +1,8 @@
 ## :tiger: 是否禁用用户
 
 * **功能说明**     
-    1. 是否禁用用户   
-    2. block为true表示禁用. false表示解除禁用   
+    - 是否禁用用户   
+    - block为true表示禁用. false表示解除禁用   
 
 * **URL：** https://IP:PORT/admin-api/v1/user/block
 

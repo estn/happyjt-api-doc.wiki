@@ -1,7 +1,7 @@
 ## :tiger: 删除Banner
 
 * **功能说明**     
-    1. 删除Banner信息
+    - 删除Banner信息
 
 * **URL：** https://IP:PORT/admin-api/v1/banner/delete
 

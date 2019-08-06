@@ -1,7 +1,7 @@
 ## :tiger: 修改排期
 
 * **功能说明**     
-    1. 修改排期  
+    - 修改排期  
 
 * **URL：** https://IP:PORT/admin-api/v1/schedule/update
 

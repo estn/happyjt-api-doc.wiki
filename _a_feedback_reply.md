@@ -1,7 +1,7 @@
 ## :tiger:  回复意见反馈
 
 * **功能说明**     
-    1. 管理员后台回复用户的意见反馈    
+    - 管理员后台回复用户的意见反馈    
 
 * **URL：** https://IP:PORT/admin-api/v1/feedback/reply
 

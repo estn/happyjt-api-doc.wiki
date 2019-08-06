@@ -1,7 +1,7 @@
 ## :tiger: 更新功能中心信息
 
 * **功能说明**     
-    1. 更新功能中心信息  
+    - 更新功能中心信息  
 
 * **URL：** https://IP:PORT/admin-api/v1/provider/update
 

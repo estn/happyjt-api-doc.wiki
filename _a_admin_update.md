@@ -1,7 +1,7 @@
 ## :tiger: 更新管理员
 
 * **功能说明**     
-    1. 更新后台管理员  
+    - 更新后台管理员  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/update
 

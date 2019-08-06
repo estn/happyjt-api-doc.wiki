@@ -1,8 +1,8 @@
 ## :tiger: 发布服务
 
 * **功能说明**     
-    1. 发布服务   
-    2. publishStatus状态只能从NONE_PUBLISH->(HAS_PUBLISH,OFFLINE)、HAS_PUBLISH->OFFLINE单向变化   
+    - 发布服务   
+    - publishStatus状态只能从NONE_PUBLISH->(HAS_PUBLISH,OFFLINE)、HAS_PUBLISH->OFFLINE单向变化   
 
 * **URL：** https://IP:PORT/admin-api/v1/serve/publish
 

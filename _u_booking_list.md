@@ -1,7 +1,7 @@
 ## :whale: 预订列表
 
 * **功能说明**     
-    1. 用户的预订列表  
+    - 用户的预订列表  
 
 * **URL：** https://IP:PORT/user-api/v1/booking/list
 

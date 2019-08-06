@@ -1,7 +1,7 @@
 ## :whale: 收藏列表
 
 * **功能说明**     
-    1. 用户分类获取收藏列表    
+    - 用户分类获取收藏列表    
 
 * **URL：** https://IP:PORT/user-api/v1/favorite/list
 

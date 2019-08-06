@@ -1,7 +1,7 @@
 ## :tiger: 删除评论
 
 * **功能说明**     
-    1. 后台管理人员删除评论        
+    - 后台管理人员删除评论        
 
 * **URL：** https://IP:PORT/admin-api/v1/comment/delete
 

@@ -1,7 +1,7 @@
 ## :whale:配置信息接口
 
 * **功能说明**     
-    1.返回系统所有的配置信息   
+    - 返回系统所有的配置信息   
 
 * **URL：** https://IP:PORT/user-api/v1/config/list
 

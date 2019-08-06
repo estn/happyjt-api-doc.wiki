@@ -1,7 +1,7 @@
 ## :tiger: 新增文章
 
 * **功能说明**     
-    1. 新增文章  
+    - 新增文章  
 
 * **URL：** https://IP:PORT/admin-api/v1/article/create
 

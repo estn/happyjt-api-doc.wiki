@@ -1,7 +1,7 @@
 ## :whale: 功能中心列表
 
 * **功能说明**     
-    1. 返回功能中心列表  
+    - 返回功能中心列表  
 
 * **URL：** https://IP:PORT/user-api/v1/provider/list
 

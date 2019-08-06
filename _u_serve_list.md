@@ -1,7 +1,7 @@
 ## :whale: 服务列表
 
 * **功能说明**     
-    1. 服务列表  
+    - 服务列表  
 
 * **URL：** https://IP:PORT/user-api/v1/serve/list
 

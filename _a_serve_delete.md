@@ -1,7 +1,7 @@
 ## :tiger: 删除服务
 
 * **功能说明**     
-    1. 删除服务  
+    - 删除服务  
 
 * **URL：** https://IP:PORT/admin-api/v1/serve/delete
 

@@ -1,7 +1,7 @@
 ## :tiger: 设置招聘是否为Banner
 
 * **功能说明**     
-    1. 设置招聘是否为Banner    
+    - 设置招聘是否为Banner    
 
 * **URL：** https://IP:PORT/admin-api/v1/job/banner
 

@@ -1,7 +1,7 @@
 ## :tiger: 用户列表
 
 * **功能说明**     
-    1. 用户列表  
+    - 用户列表  
 
 * **URL：** https://IP:PORT/admin-api/v1/user/list
 

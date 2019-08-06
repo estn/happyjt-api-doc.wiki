@@ -1,7 +1,7 @@
 ## :tiger: 获取小程序功能中心客户详情
 
 * **功能说明**     
-    1. 获取小程序功能中心客户详情   
+    - 获取小程序功能中心客户详情   
 
 * **URL：** https://IP:PORT/admin-api/v1/customer/detail
 

@@ -1,7 +1,7 @@
 ## :honeybee: 用户签到
 
 * **功能说明**     
-    1. 用户签到    
+    - 用户签到    
 
 * **URL：** https://IP:PORT/customer-api/v1/serve/sign
 

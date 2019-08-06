@@ -1,10 +1,10 @@
 ## :whale:新增资源
 
 * **功能说明**     
-    1.向服务器提交资源      
-    2.资源File使用BASE64进行编码    
-    3.其他接口使用本接口返回的数据时,请使用relativeUrl字段    
-    4.支持批量上传.批量上传是files字段多个值使用","进行分割    
+    - 向服务器提交资源      
+    - 资源File使用BASE64进行编码    
+    - 其他接口使用本接口返回的数据时,请使用relativeUrl字段    
+    - 支持批量上传.批量上传是files字段多个值使用","进行分割    
 
 * **URL：** https://IP:PORT/user-api/v1/resources/upload/image  
 

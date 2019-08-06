@@ -1,7 +1,7 @@
 ## :whale: 预订服务
 
 * **功能说明**     
-    1. 预定服务  
+    - 预定服务  
 
 * **URL：** https://IP:PORT/user-api/v1/booking/create
 

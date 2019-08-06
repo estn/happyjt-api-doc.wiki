@@ -1,9 +1,9 @@
 ## :tiger: 排期列表
 
 * **功能说明**     
-    1. 排期列表    
-    2. 返回指定服务的全部排期列表    
-    3. startTime和endTime如果不为空, 则查询该范围内的排期. serveId为必须参数
+    - 排期列表    
+    - 返回指定服务的全部排期列表    
+    - startTime和endTime如果不为空, 则查询该范围内的排期. serveId为必须参数
 
 * **URL：** https://IP:PORT/admin-api/v1/schedule/list
 

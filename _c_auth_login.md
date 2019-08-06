@@ -1,7 +1,7 @@
 ## :honeybee: 客户登录
 
 * **功能说明**     
-    1. 客户登录小程序     
+    - 客户登录小程序     
 
 * **URL：** https://IP:PORT/customer-api/v1/auth/login
 

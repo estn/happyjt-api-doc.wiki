@@ -1,7 +1,7 @@
 ## :tiger: 修改管理员密码
 
 * **功能说明**     
-    1. 修改后台管理员密码  
+    - 修改后台管理员密码  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/password/update
 

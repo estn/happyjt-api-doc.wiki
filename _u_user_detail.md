@@ -1,7 +1,7 @@
 ## :whale: 用户详情
 
 * **功能说明**     
-    1. 用户详情    
+    - 用户详情    
 
 * **URL：** https://IP:PORT/user-api/v1/user/detail
 

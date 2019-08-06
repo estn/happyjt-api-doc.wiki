@@ -1,8 +1,8 @@
 ## :tiger: 更新小程序功能中心客户
 
 * **功能说明**     
-    1. 更新小程序功能中心客户   
-    2. customerName和telephone均需要唯一     
+    - 更新小程序功能中心客户   
+    - customerName和telephone均需要唯一     
 
 * **URL：** https://IP:PORT/admin-api/v1/customer/update
 

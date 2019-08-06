@@ -1,7 +1,7 @@
 ## :whale: 文章列表 
 
 * **功能说明**     
-    1. 文章列表  
+    - 文章列表  
 
 * **URL：** https://IP:PORT/user-api/v1/article/comment/list
 

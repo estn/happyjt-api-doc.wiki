@@ -1,7 +1,7 @@
 ## :tiger: 文章列表
 
 * **功能说明**     
-    1. 分页获取文章列表  
+    - 分页获取文章列表  
 
 * **URL：** https://IP:PORT/admin-api/v1/article/list
 

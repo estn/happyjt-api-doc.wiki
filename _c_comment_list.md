@@ -1,7 +1,7 @@
 ## :honeybee: 评论列表
 
 * **功能说明**     
-    1. 获取评论列表    
+    - 获取评论列表    
 
 * **URL：** https://IP:PORT/customer-api/v1/comment/list
 
@@ -73,7 +73,7 @@
                         "commentType":"SERVE_ACTIVITY",
                         "score":5,
                         "content":"感觉不错哦",
-                        "images":"http://localhost:8080/file/happyjt/resources/1.png,http://localhost:8080/file/happyjt/resources/2.png",
+                        "images":"http://localhost:8080/file/happyjt/resources/-png,http://localhost:8080/file/happyjt/resources/2.png",
                         "commentTime":"2019-08-03 09:44:23",
                         "commentId":2
                     }

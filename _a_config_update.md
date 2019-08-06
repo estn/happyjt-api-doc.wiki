@@ -1,7 +1,7 @@
 ## :tiger:更新配置信息接口
 
 * **功能说明**     
-    1.更新配置信息接口
+    -更新配置信息接口
 
 * **URL：** https://IP:PORT/admin-api/v1/config/update
 

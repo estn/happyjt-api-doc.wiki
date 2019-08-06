@@ -1,7 +1,7 @@
 ## :tiger: 文章详情
 
 * **功能说明**     
-    1. 获取文章详情  
+    - 获取文章详情  
 
 * **URL：** https://IP:PORT/admin-api/v1/article/detail
 

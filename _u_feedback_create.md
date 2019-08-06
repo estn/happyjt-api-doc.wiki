@@ -1,7 +1,7 @@
 ## :whale: 用户填写意见反馈
 
 * **功能说明**     
-    1. 用户添加意见反馈        
+    - 用户添加意见反馈        
 
 * **URL：** https://IP:PORT/user-api/v1/feedback/create
 

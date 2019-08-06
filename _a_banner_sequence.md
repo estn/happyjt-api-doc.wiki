@@ -1,7 +1,7 @@
 ## :tiger: 调整Banner顺序
 
 * **功能说明**     
-    1. 调整Banner顺序
+    - 调整Banner顺序
 
 * **URL：** https://IP:PORT/admin-api/v1/banner/update/sequence
 

@@ -1,7 +1,7 @@
 ## :whale: 更新用户详情
 
 * **功能说明**     
-    1. 更新用户详情    
+    - 更新用户详情    
 
 * **URL：** https://IP:PORT/user-api/v1/user/update
 

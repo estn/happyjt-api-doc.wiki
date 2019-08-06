@@ -1,7 +1,7 @@
 ## :tiger: 新增功能中心
 
 * **功能说明**     
-    1. 新增功能中心  
+    - 新增功能中心  
 
 * **URL：** https://IP:PORT/admin-api/v1/provider/create
 

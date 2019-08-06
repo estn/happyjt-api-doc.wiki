@@ -1,7 +1,7 @@
 ## :tiger: 管理员列表
 
 * **功能说明**     
-    1. 后台管理员列表  
+    - 后台管理员列表  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/list
 

@@ -1,7 +1,7 @@
 ## :tiger: 新增排期
 
 * **功能说明**     
-    1. 新增排期  
+    - 新增排期  
 
 * **URL：** https://IP:PORT/admin-api/v1/schedule/create
 

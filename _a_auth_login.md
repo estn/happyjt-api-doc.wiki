@@ -1,7 +1,7 @@
 ## :tiger: 管理后台登录
 
 * **功能说明**     
-    1. 管理员登录管理系统.   
+    - 管理员登录管理系统.   
 
 * **URL：** https://IP:PORT/admin-api/v1/auth/login
 

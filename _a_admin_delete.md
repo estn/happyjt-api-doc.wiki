@@ -1,7 +1,7 @@
 ## :tiger: 删除管理员
 
 * **功能说明**     
-    1. 删除后台管理员  
+    - 删除后台管理员  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/delete
 

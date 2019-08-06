@@ -1,7 +1,7 @@
 ## :honeybee: 评论列表
 
 * **功能说明**     
-    1. 获取评论列表    
+    - 获取评论列表    
 
 * **URL：** https://IP:PORT/customer-api/v1/comment/list
 

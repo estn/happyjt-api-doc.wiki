@@ -1,8 +1,8 @@
 ## :tiger: 小程序功能中心客户列表
 
 * **功能说明**     
-    1. 小程序功能中心客户列表   
-    2. providerId为空表示获取的全部数据
+    - 小程序功能中心客户列表   
+    - providerId为空表示获取的全部数据
 
 * **URL：** https://IP:PORT/admin-api/v1/customer/list
 

@@ -1,7 +1,7 @@
 ## :tiger: 删除排期
 
 * **功能说明**     
-    1. 删除排期  
+    - 删除排期  
 
 * **URL：** https://IP:PORT/admin-api/v1/schedule/delete
 

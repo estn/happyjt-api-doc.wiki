@@ -1,8 +1,8 @@
 ## :whale: 收藏
 
 * **功能说明**     
-    1. 用户收藏    
-    2. 收藏的类型为 文章、服务、招聘
+    - 用户收藏    
+    - 收藏的类型为 文章、服务、招聘
 
 * **URL：** https://IP:PORT/user-api/v1/favorite/create
 

@@ -1,7 +1,7 @@
 ## :tiger: 新增管理员
 
 * **功能说明**     
-    1. 新增后台管理员  
+    - 新增后台管理员  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/create
 

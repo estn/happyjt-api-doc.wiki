@@ -1,7 +1,7 @@
 ## :tiger: 功能中心列表
 
 * **功能说明**     
-    1. 功能中心列表  
+    - 功能中心列表  
 
 * **URL：** https://IP:PORT/admin-api/v1/provider/list
 

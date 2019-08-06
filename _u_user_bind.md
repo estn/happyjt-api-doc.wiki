@@ -1,7 +1,7 @@
 ## :whale: 用户绑定手机
 
 * **功能说明**     
-    1. 用户绑定手机   
+    - 用户绑定手机   
 
 * **URL：** https://IP:PORT/user-api/v1/user/bind
 

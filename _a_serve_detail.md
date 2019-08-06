@@ -1,7 +1,7 @@
 ## :tiger: 服务详情
 
 * **功能说明**     
-    1. 服务详情  
+    - 服务详情  
 
 * **URL：** https://IP:PORT/admin-api/v1/serve/detail
 

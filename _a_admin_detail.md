@@ -1,7 +1,7 @@
 ## :tiger: 管理员详情
 
 * **功能说明**     
-    1. 管理员详情  
+    - 管理员详情  
 
 * **URL：** https://IP:PORT/admin-api/v1/admin/detail
 

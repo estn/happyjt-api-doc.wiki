@@ -1,7 +1,7 @@
 ## :honeybee: 更新用户密码
 
 * **功能说明**     
-    1. 更新用户密码    
+    - 更新用户密码    
 
 * **URL：** https://IP:PORT/customer-api/v1/customer/password
 

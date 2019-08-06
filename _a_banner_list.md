@@ -1,7 +1,7 @@
 ## :tiger: Banner列表
 
 * **功能说明**     
-    1. 获取Banner列表    
+    - 获取Banner列表    
 
 * **URL：** https://IP:PORT/admin-api/v1/banner/list
 

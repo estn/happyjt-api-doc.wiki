@@ -1,7 +1,7 @@
 ## :whale: 取消收藏
 
 * **功能说明**     
-    1. 用户取消收藏    
+    - 用户取消收藏    
 
 * **URL：** https://IP:PORT/user-api/v1/favorite/cancel
 

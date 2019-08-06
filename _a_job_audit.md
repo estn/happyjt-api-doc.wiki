@@ -1,7 +1,7 @@
 ## :tiger: 审核招聘
 
 * **功能说明**     
-    1. 审核招聘    
+    - 审核招聘    
 
 * **URL：** https://IP:PORT/admin-api/v1/job/aduit
 

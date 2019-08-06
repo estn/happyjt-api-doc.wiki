@@ -1,8 +1,8 @@
 ## :tiger: 更新文章
 
 * **功能说明**     
-    1. 更新文章  
-    2. 发布文章也用此接口  
+    - 更新文章  
+    - 发布文章也用此接口  
 
 * **URL：** https://IP:PORT/admin-api/v1/article/update
 
