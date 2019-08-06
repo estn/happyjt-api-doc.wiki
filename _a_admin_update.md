@@ -17,6 +17,7 @@
     | adminName     |String|  | 用户名|
     | name     |String|  | 姓名|
     | telephone     |String|  | 手机号|
+    | telephpermissionone     |String|  | 权限|
     | adminRole     |String|  | 角色<ul><li>ADMIN 管理员</li><li>STAFF 业务员</li></ul>|
 
 
@@ -30,6 +31,7 @@
             "name":"张三2",
             "telephone":"18010558729",
             "adminRole":"ADMIN",
+            "permission":"user,comment",
             "adminId":1
         }
     }

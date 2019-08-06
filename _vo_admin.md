@@ -9,6 +9,7 @@
         "name":"张三",
         "telephone":"18010558729",
         "adminRole":"ADMIN",
+        "permission":"user,comment",
         "adminId":1
     }
     ```
@@ -21,6 +22,7 @@
     | name        |String  |   |姓名   |
     | telephone        |String  |   | 手机   |
     | adminRole        |String  |   | 角色<ul><li>ADMIN 管理员</li><li>STAFF 业务员</li></ul>  |
+    | permission        | String |   | 权限字段  |
     | adminId        |Long  |   | 管理员ID  |
 
 

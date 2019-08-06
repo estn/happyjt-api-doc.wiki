@@ -17,6 +17,7 @@
     | password     |String| Y | 密码|
     | name     |String|  | 姓名|
     | telephone     |String|  | 手机号|
+    | permission     |String|  | 权限|
     | adminRole     |String| Y | 角色<ul><li>ADMIN 管理员</li><li>STAFF 业务员</li></ul>|
 
 
@@ -30,6 +31,7 @@
             "name":"张三",
             "telephone":"18010558729",
             "adminRole":"ADMIN",
+            "permission":"user,comment",
             "adminId":2
         }
     }

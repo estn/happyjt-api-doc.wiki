@@ -26,6 +26,7 @@
             "name":"张三",
             "telephone":"18010558729",
             "adminRole":"ADMIN",
+            "permission":"user,comment",
             "adminId":2
         }
     }
