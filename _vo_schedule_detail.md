@@ -78,10 +78,10 @@
     | scheduleDetailId   |Long|   |排期详情ID  |
     | signs   |List<Sign>|   |签到列表  |
     |   Sign ||   |  |
-    |   user |[User](_vo_user)|   | 用户信息 |
-    | scheduleStartTime   |Date|   |排期开始时间  |
-    | scheduleEndTime   |Date|   |排期结束时间  |
-    | sign   |Boolean|   |是否签到  |
-    | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
-    | signId   |Long|   |签到ID  |
+    | sign.user |[User](_vo_user)|   | 用户信息 |
+    | sign.scheduleStartTime   |Date|   |排期开始时间  |
+    | sign.scheduleEndTime   |Date|   |排期结束时间  |
+    | sign.sign   |Boolean|   |是否签到  |
+    | sign.status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
+    | sign.signId   |Long|   |签到ID  |
 
