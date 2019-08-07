@@ -71,7 +71,7 @@
     | serve   |[Serve](_vo_serve)|   |服务详情  |
     | scheduleStartTime   |Date|   |排期开始时间  |
     | scheduleEndTime   |Date|   |排期结束时间  |
-    | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
+    | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
     | totalNumber   |Integer|   |总人数  |
     | signNumber   |Integer|   |已签到人数  |
     | bookingNumber   |Integer|   |已预约人数  |
