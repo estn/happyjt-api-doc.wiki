@@ -14,8 +14,13 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | targetId     |Long| Y | 收藏目标ID|
-    | commentType     |String| Y | 收藏类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
+    | nickName     |String|  | 用户昵称|
+    | name     |String|  | 用户名|
+    | content     |String|  | 评论内容|
+    | targetId     |Long|  | 收藏目标ID|
+    | commentType     |String|  | 收藏类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
+    | startTime     |Date|  | 开始时间|
+    | endTime     |Date|  | 结束时间|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

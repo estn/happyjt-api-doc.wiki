@@ -2,11 +2,12 @@
 
 * **功能说明**     
     - 小程序端发送验证码   
-    - 验证码发送成功时,返回一个stamp,该值与验证码code是对应关系,在校验验证码时需要上传该参数    
+    - 验证码发送成功时,返回一个stamp,该值与验证码code是对应关系,在校验验证码时需要上传该参数  
+    - 在用户端需要先登录后才能发送验证码   
 
 * **URL：** https://IP:PORT/user-api/v1/message/code
 
-* **Authorization：** N 
+* **Authorization：** Y 
 
 * **请求方式：** POST  /  `HTTPS`
 

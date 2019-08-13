@@ -13,6 +13,10 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | nickName     |String|  | 用户昵称|
+    | name     |String|  | 用户名|
+    | bind     |Boolean|  | 是否绑定手机|
+    | block     |Boolean|  | 是否黑名单|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

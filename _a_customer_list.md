@@ -14,7 +14,9 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | providerId     |Long| Y | 功能中心ID|
+    | customerName     |String|  | 客户名称|
+    | name     |String|  | 用户名|
+    | providerId     |Long|  | 功能中心ID|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

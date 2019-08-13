@@ -13,6 +13,12 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | title     |String|  | 标题|
+    | author     |String|  | 来源|
+    | articleType     |String|  | 文章类型<ul><li>ANNOUNCEMENT 公告</li><li>NEWS 资讯</li></ul>|
+    | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li></ul>|
+    | startTime     |Date|  | 开始时间|
+    | endTime     |Date|  | 结束时间|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

@@ -14,6 +14,10 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | nickName     |String|  | 用户昵称|
+    | name     |String|  | 用户名|
+    | startTime     |Date|  | 开始时间|
+    | endTime     |Date|  | 结束时间|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

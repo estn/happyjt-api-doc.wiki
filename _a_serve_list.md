@@ -13,6 +13,10 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | title     |String|  | 服务标题|
+    | providerName     |String|  | 功能中心名称|
+    | serveType     |String|  | 服务类型 <ul><li>ACTIVITY 服务</li><li>COURSE 课程</li></ul>|
+    | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li></ul>|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 

@@ -13,6 +13,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | name     |String|  | 功能中心名称|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
