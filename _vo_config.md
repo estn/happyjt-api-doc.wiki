@@ -27,3 +27,4 @@
 
     COMMUNITY 社区集合
     SERVICE_PHONE 联系客服电话
+    HELP_PAGE 帮助页

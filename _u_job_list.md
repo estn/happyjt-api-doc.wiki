@@ -13,7 +13,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | keyword     |String| Y | 搜索关键字|
+    | keyword     |String|  | 搜索关键字|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
     
