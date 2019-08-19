@@ -25,26 +25,25 @@
         "code":"ACK.0001",
         "data":{
             "pageIndex":1,
-            "pageSize":10,
-            "pageCount":1,
-            "totalCount":1,
+            "pageSize":1,
+            "pageCount":2,
+            "totalCount":2,
             "domains":[
                 {
                     "articleType":"NEWS",
-                    "title":"巩固机构改革成果",
+                    "title":"巩固机构改革成果 开创全面深化改革新局面",
                     "subtitle":"习近平总书记在深化党和国家机构改革总结会议上发表的重要讲话",
                     "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
                     "author":"新华网",
-                    "content":"在社会各界引发强烈反响。广大干部群众一致认为，总书记的重要讲话具有很强的思想性、指导性、针对性。大家纷纷表示，要增强“四个意识”、坚定“四个自信”、做到“两个维护”，推动各项改革落实落细落地，不断开创全面深化改革新局面。",
-                    "viewCount":0,
-                    "likeCount":0,
+                    "viewCount":3,
+                    "likeCount":1,
                     "commentCount":0,
-                    "banner":false,
-                    "publishTime":"2019-07-08 22:19:04",
+                    "banner":true,
+                    "publishTime":"2019-07-28 23:19:21",
                     "like":false,
-                    "sequence":1,
                     "publishStatus":"HAS_PUBLISH",
-                    "articleId":1
+                    "sequence":1,
+                    "articleId":2
                 }
             ]
         }

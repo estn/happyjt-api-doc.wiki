@@ -35,10 +35,7 @@
   * [2.4.3 取消收藏](_u_favorite_cancel)
 * [**2.5 搜索**]()
   * [2.5.1 搜索列表](_u_search_list)
-
-<!--* [**2.2 文章**]()
-  * [2.2.1 文章列表](_u_article_list)
-  * [2.2.2 文章详情](_u_article_detail)
-  * [2.2.3 文章评论列表](_u_article_comment_list)
-  * [2.2.4 评论文章](_u_article_comment)
-  * [2.2.5 点赞文章](_u_article_like) -->
+* [**2.6 文章**]()
+  * [2.6.1 文章列表](_u_article_list)
+  * [2.6.2 文章详情](_u_article_detail)
+  * [2.6.3 点赞文章](_u_article_like)
