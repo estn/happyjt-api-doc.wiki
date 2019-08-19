@@ -44,7 +44,7 @@
     | title     |String|  | 招聘标题|
     | thumbnail     |String|  | 缩略图|
     | salary     |String|  | 薪资待遇|
-    | salaryType     |String|  | 薪资类型[YEAR-年薪、MONTH-月薪]|
+    | salaryType     |String|  | 薪资类型<ul><li>YEAR 年薪</li><li>MONTH 月薪</li></ul>|
     | companyName     |String|  | 公司名称|
     | companyAddress     |String|  | 公司地址|
     | needNumber     |Integer|  | 招聘人数|
@@ -52,9 +52,9 @@
     | description     |String|  | 岗位详情|
     | workContent     |String|  | 工作内容|
     | welfare     |String|  | 福利待遇|
-    | payStatus     |String|  | 支付状态[NONE_PAY-未支付、HAS_PAY-已支付]|
-    | auditStatus     |String|  | 审核状态[NONE_AUDIT-未审核、HAS_AUDIT-已审核]|
-    | banner     |Boolean|  | 是否Banner[true-是、false-否]|
+    | payStatus     |String|  | 支付状态 <ul><li>NONE_PAY 未支付</li><li>HAS_PAY 已支付</li></ul>|
+    | auditStatus     |String|  | 审核状态<ul><li>NONE_AUDIT 未审核</li><li>HAS_AUDIT 已审核</li><li>FAIL_AUDIT 审核失败</li></ul>|
+    | banner     |Boolean|  | 是否Banner|
     | jobId     |Long|  | 招聘ID|
 
 
