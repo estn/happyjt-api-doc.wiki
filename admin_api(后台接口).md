@@ -69,6 +69,7 @@
   * [2.10.1 招聘列表](_a_job_list)
   * [2.10.2 审核招聘](_a_job_audit)
   * [2.10.3 设置招聘为Banner](_a_job_banner) 
+  * [2.10.4 设置招聘过期时间](_a_job_expire) 
 
 
 

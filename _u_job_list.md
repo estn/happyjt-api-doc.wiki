@@ -46,10 +46,10 @@
                         "block":false,
                         "userId":1
                     },
-                    "title":"食品仓库管理人员1",
+                    "title":"食品仓库管理人员",
                     "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
                     "salary":"3000-5000/月",
-                    "salaryType":"MONTH",
+                    "email":"1234@qq.com",
                     "companyName":"食品加工有限公司",
                     "companyAddress":"成都市金堂县",
                     "needNumber":10,
@@ -59,7 +59,9 @@
                     "welfare":"每周双休",
                     "payStatus":"HAS_PAY",
                     "auditStatus":"HAS_AUDIT",
-                    "banner":true,
+                    "startTime":"2019-08-12 12:00:00",
+                    "endTime":"2019-10-12 12:00:00",
+                    "expireTime":"2019-10-12 12:00:00",
                     "jobId":1
                 }
             ]
