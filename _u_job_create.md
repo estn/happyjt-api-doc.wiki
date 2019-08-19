@@ -2,8 +2,7 @@
 
 * **功能说明**     
     - 用户新增招聘信息     
-    - 招聘信息需要支付并且审核后才能显示在客户端   
-    - 填写招聘信息后会直接返回支付相关的信息.用于用户支付
+    - 招聘信息需要审核后才能显示在客户端   
 
 * **URL：** https://IP:PORT/user-api/v1/job/create
 
@@ -37,14 +36,23 @@
     {
         "code":"ACK.0001",
         "data":{
-            "jobId":1,
-            "requestPayment":{
-                "timeStamp":"1560868359",
-                "package":"prepay_id=wx18223239335918690df7f1bb1383125000",
-                "paySign":"82c50d5a62a8c29076af9a76571ac053",
-                "signType":"MD5",
-                "nonceStr":"20b26bdced164580b35b3ee6f4715140"
-            }
+            "title":"食品仓库管理人员1",
+            "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
+            "salary":"3000-5000/月",
+            "email":"1234@qq.com",
+            "companyName":"食品加工有限公司",
+            "companyAddress":"成都市金堂县",
+            "needNumber":10,
+            "workAddress":"成都市金堂县",
+            "description":"负责公司食品的仓库库存管理",
+            "workContent":"做好数据记录和分析",
+            "welfare":"每周双休",
+            "payStatus":"HAS_PAY",
+            "auditStatus":"NONE_AUDIT",
+            "startTime":"2019-08-12 12:00:00",
+            "endTime":"2019-10-12 12:00:00",
+            "expireTime":"2019-10-12 12:00:00",
+            "jobId":1
         }
     }
     ```
@@ -53,5 +61,4 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | jobId   |Long|   |  |
-    | requestPayment   |Object|   | 微信支付信息 |
+    | data   |[Job](_vo_job)|   | 招聘详情 |
