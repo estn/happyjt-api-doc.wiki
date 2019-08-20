@@ -11,8 +11,12 @@
 
 * **请求参数**
 
+
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
+    | title     |String|  |招聘标题 |
+    | companyName     |String|  |公司名称 |
+    | auditStatus     |String| |审核状态<ul><li>NONE_AUDIT 未审核</li><li>HAS_AUDIT 已审核</li><li>FAIL_AUDIT 审核失败</li></ul> |
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
