@@ -16,6 +16,7 @@
     | ------  | ------ | ------   | ------        |
     | jobId     |Long| Y | 招聘ID|
     | auditStatus     |String| Y |审核状态<ul><li>NONE_AUDIT 未审核</li><li>HAS_AUDIT 已审核</li><li>FAIL_AUDIT 审核失败</li></ul> |
+    | reason     |String| Y | 审核失败原因|
 
 
 * **响应示例**

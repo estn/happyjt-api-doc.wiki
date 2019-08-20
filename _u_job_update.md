@@ -16,7 +16,6 @@
     | ------  | ------ | ------   | ------        |
     | jobId     |Long| Y | 招聘ID|
     | title     |String| Y | 招聘标题|
-    | thumbnail     |String| Y | 缩略图|
     | salary     |String| Y | 薪资待遇|
     | email     |String| Y | 邮箱|
     | companyName     |String| Y | 公司名称|
