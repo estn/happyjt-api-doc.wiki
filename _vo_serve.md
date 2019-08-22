@@ -50,7 +50,7 @@
     |   名称   |值类型 | 是否为空 | 描述          |
     | ------  | ------ | ------   | ------        |
     | provider     |[Provider](_vo_provider)|  | 功能中心|
-    | serveType     |String|  | 服务类型 <ul><li>ACTIVITY 服务</li><li>COURSE 课程</li></ul> |
+    | serveType     |String|  | 服务类型 <ul><li>ACTIVITY 活动</li><li>COURSE 课程</li></ul> |
     | title     |String|  | 服务标题|
     | thumbnail     |String|  | 缩略图|
     | summary     |String|  | 简介|
