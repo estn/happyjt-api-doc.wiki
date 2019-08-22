@@ -18,6 +18,7 @@
         "address":"锦江区成龙路",
         "email":"123@qq.com",
         "block":false,
+        "subscribe":false,
         "userId":1
     }
     ```
@@ -39,6 +40,7 @@
     | address     |String|  | 地址|
     | email     |String|  | 邮箱|
     | block     |Boolean|  | 是否禁用|
+    | subscribe     |Boolean|  | 是否订阅公众号|
     | userId     |Long|  | 用户ID|
 
 

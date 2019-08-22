@@ -16,6 +16,8 @@
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
     | code     |String| Y | jscode|
+    | nickName     |String| Y | 昵称|
+    | avatarUrl     |String| Y | 头像|
 
 * **响应示例**
 
@@ -30,6 +32,7 @@
                 "avatarUrl":"http://localhost:8080/file/happyjt/resource/abc.png",
                 "telephone":"18010558729",
                 "bind":true,
+                "subscribe":false,
                 "name":"李四",
                 "sex":"MALE",
                 "birthday":"2000-01-01",

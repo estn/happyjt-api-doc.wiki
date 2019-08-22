@@ -38,6 +38,7 @@
             "address":"锦江区成龙路",
             "email":"123@qq.com",
             "block":false,
+            "subscribe":false,
             "userId":2
         }
     }

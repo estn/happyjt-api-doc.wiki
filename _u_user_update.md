@@ -16,9 +16,7 @@
     | userId     |Long| Y | 用户ID|
     | nickName     |String|  | 昵称|
     | avatarUrl     |String|  | 头像|
-    | telephone     |String|  | 手机|
     | community     |String|  | 社区|
-    | bind     |Boolean|  | 是否绑定手机|
     | name     |String|  | 姓名|
     | sex     |String|  | 性别<ul><li>MALE 男性</li><li>FEMALE 女性</li></ul>|
     | birthday     |String|  | 使用须知|
@@ -45,6 +43,7 @@
             "address":"锦江区成龙路",
             "email":"123@qq.com",
             "block":false,
+            "subscribe":false,
             "userId":2
         }
     }
