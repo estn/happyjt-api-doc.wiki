@@ -78,7 +78,7 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| -----   |------       |
     | user     |[User](_vo_user)|  | 评论者信息|
-    | commentType     |String|  | 收藏类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
+    | commentType     |String|  | 评论类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
     | serve     |[Serve](_vo_serve)|  | 服务详情|
     | article     |[Article](_vo_article)|  | 文章详情|
     | score     |Double|  | 评分|

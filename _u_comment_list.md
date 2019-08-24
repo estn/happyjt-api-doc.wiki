@@ -13,8 +13,8 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | targetId     |Long| Y | 收藏目标ID|
-    | commentType     |String| Y | 收藏类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
+    | targetId     |Long| Y | 评论目标ID|
+    | commentType     |String| Y | 评论类型<ul><li>ARTICLE_ANNOUNCEMENT 文章-公告</li><li>ARTICLE_NEWS 文章-资讯</li><li>SERVE_ACTIVITY 服务-活动</li><li>SERVE_COURSE 服务-课程</li></ul>|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
