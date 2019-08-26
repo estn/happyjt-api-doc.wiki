@@ -2,11 +2,10 @@
 
 * **功能说明**     
     - 向服务器提交资源      
-    - 资源File使用BASE64进行编码    
-    - 其他接口使用本接口返回的数据时,请使用relativeUrl字段    
-    - 支持批量上传.批量上传是files字段多个值使用","进行分割    
+    - 文件内容直接通过File文件流的形式上传即可. 可以直接通过input type="file" 的方式上传   
+   
 
-* **URL：** https://IP:PORT/admin-api/v1/resources/upload/image  
+* **URL：** https://IP:PORT/admin-api/v1/resources  
 
 * **Authorization：** N 
 
@@ -16,12 +15,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | fileJson     | List\<[JSONObject]()\> | Y | JSON字符串  |
-    
-    JSONObject:point_down:
-    |   名称   |值类型 | 是否必须 | 描述          |
-    | ------  | ------ | ------   | ------        |
-    | file|String||Base64内容|
+    | file     | File | Y | 文件流集合  |
     
 
 * **响应示例**
