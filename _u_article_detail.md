@@ -33,6 +33,7 @@
             "banner":false,
             "publishTime":"2019-07-08 22:19:04",
             "like":false,
+            "favorite":false,
             "sequence":1,
             "publishStatus":"HAS_PUBLISH",
             "articleId":1
