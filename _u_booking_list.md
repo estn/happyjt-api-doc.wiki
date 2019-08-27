@@ -14,7 +14,6 @@
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
     | userId     |Long| Y |用户ID |
-    | serveType     |String| Y |服务类型 <ul><li>ACTIVITY 服务</li><li>COURSE 课程</li></ul> |
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
