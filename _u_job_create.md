@@ -24,8 +24,8 @@
     | workAddress     |String| Y | 工作地址|
     | description     |String| Y | 岗位详情|
     | workContent     |String| Y | 工作内容|
-    | startTime     |Date|  | 开始时间|
-    | endTime     |Date|  | 结束时间|
+    | startTime     |Date| Y | 开始时间|
+    | endTime     |Date|  Y| 结束时间|
     | welfare     |String| Y | 福利待遇|
 
 
