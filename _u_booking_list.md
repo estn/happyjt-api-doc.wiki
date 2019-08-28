@@ -22,64 +22,81 @@
 
     ```json
     {
-        "code":"ACK.0001",
-        "data":{
-            "pageIndex":1,
-            "pageSize":10,
-            "pageCount":1,
-            "totalCount":2,
-            "domains":[
-                {
-                    "user":{
-                        "nickName":"18010558729",
-                        "userNo":"201907252151224062682690",
-                        "qr":"http://localhost:8080/file/happyjt/resources/201907/25/f6/f62bd927f9bb4c74966542c04d1fcafc.png",
-                        "avatarUrl":"http://localhost:8080/file/happyjt/resource/abc.png",
-                        "telephone":"18010558730",
-                        "bind":true,
-                        "name":"李四",
-                        "sex":"MALE",
-                        "birthday":"2000-01-01",
-                        "community":"成龙路社区",
-                        "address":"锦江区成龙路",
-                        "email":"123@qq.com",
-                        "block":false,
-                        "userId":1
-                    },
-                    "serve":{
-                        "serveType":"COURSE",
-                        "title":"上下五千年历史讲解",
-                        "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
-                        "summary":"金堂图书馆,为广大市民开放. 欢迎市民前往",
-                        "detail":"上下五千年历史讲解",
+    "code":"ACK.0001",
+    "data":{
+        "pageIndex":1,
+        "pageSize":10,
+        "pageCount":1,
+        "totalCount":2,
+        "domains":[
+            {
+                "user":{
+                    "nickName":"18010558729",
+                    "userNo":"201907252151224062682690",
+                    "qr":"http://localhost:8080/file/happyjt/resources/201907/25/f6/f62bd927f9bb4c74966542c04d1fcafc.png",
+                    "avatarUrl":"http://localhost:8080/file/happyjt/resource/abc.png",
+                    "telephone":"18010558730",
+                    "bind":true,
+                    "name":"李四",
+                    "sex":"MALE",
+                    "birthday":"2000-01-01",
+                    "community":"成龙路社区",
+                    "address":"锦江区成龙路",
+                    "email":"123@qq.com",
+                    "block":false,
+                    "userId":1
+                },
+                "serve":{
+                    "provider":{
+                        "name":"金堂图书馆",
+                        "thumbnail":"http://localhost:8080/file/happyjt/resources/abcdefg.png",
+                        "summary":"壹悦书吧,欢迎免费阅读",
                         "address":"金茂街288号",
-                        "images":"http://localhost:8080/file/happyjt/resources/abcd.png,http://localhost:8080/file/happyjt/resources/2.png,http://localhost:8080/file/happyjt/resources/3.png",
-                        "totalNumber":100,
-                        "numberPerTimes":1,
-                        "usageTimes":1,
-                        "serveStartTime":"2019-08-01 12:00:00",
-                        "serveEndTime":"2019-09-01 12:00:00",
-                        "activityCancelHours":3,
-                        "activityBookHours":2,
-                        "courseBookStartTime":"2019-07-23 12:00:00",
-                        "courseBookEndTime":"2019-09-01 12:00:00",
-                        "courseClassTime":"每周周一上午9点到12点",
-                        "publishStatus":"HAS_PUBLISH",
-                        "banner":true,
-                        "favorite":false,
-                        "comment":false,
-                        "serveId":2
+                        "telephone":"18010558729",
+                        "hours":"工作日: 08:00-20:00",
+                        "detail":"提供各种少儿阅读书籍",
+                        "lng":"104.152279",
+                        "lat":"30.61209",
+                        "viewCount":2,
+                        "commentCount":1,
+                        "score":5,
+                        "sequence":1,
+                        "providerId":1
                     },
-                    "bookingTime":"2019-08-04 21:09:06",
-                    "week":3,
-                    "scheduleStartTime":"15:00",
-                    "scheduleEndTime":"16:00",
-                    "status":"PROGRESS",
-                    "bookingId":3
-                }
-            ]
-        }
+                    "serveType":"COURSE",
+                    "title":"上下五千年历史讲解",
+                    "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
+                    "summary":"金堂图书馆,为广大市民开放. 欢迎市民前往",
+                    "detail":"上下五千年历史讲解",
+                    "address":"金茂街288号",
+                    "images":"http://localhost:8080/file/happyjt/resources/abcd.png,http://localhost:8080/file/happyjt/resources/2.png,http://localhost:8080/file/happyjt/resources/3.png",
+                    "totalNumber":100,
+                    "numberPerTimes":1,
+                    "usageTimes":1,
+                    "serveStartTime":"2019-08-01 12:00:00",
+                    "serveEndTime":"2019-09-01 12:00:00",
+                    "activityCancelHours":3,
+                    "activityBookHours":2,
+                    "courseBookStartTime":"2019-07-23 12:00:00",
+                    "courseBookEndTime":"2019-09-01 12:00:00",
+                    "courseClassTime":"每周周一上午9点到12点",
+                    "publishStatus":"HAS_PUBLISH",
+                    "banner":true,
+                    "favorite":false,
+                    "comment":false,
+                    "serveId":2
+                },
+                "bookingTime":"2019-08-04 21:09:06",
+                "week":3,
+                "scheduleStartTime":"15:00",
+                "scheduleEndTime":"16:00",
+                "status":"PROGRESS",
+                "serveTime":"周三 15:00-16:00",
+                "bookingId":3
+            }
+        ]
     }
+}
     ```
 
 * **响应参数**     
@@ -94,4 +111,5 @@
     | scheduleEndTime   |String|   | 排期结束时间 |
     | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
     | bookingId   |Long|   | 预订ID |
+    | serveTime   |String|   | 时间 |
 
