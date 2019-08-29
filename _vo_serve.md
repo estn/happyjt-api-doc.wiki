@@ -38,6 +38,7 @@
         "serveEndTime":"2019-09-01 12:00:00",
         "courseClassTime":"每周周一上午9点到12点",
         "publishStatus":"HAS_PUBLISH",
+        "publishTime":"2019-09-01 12:00:00",
         "banner":true,
         "favorite":false,
         "comment":false,
@@ -68,6 +69,7 @@
     | courseBookEndTime     |Date| Y | **课程**预约结束时间|
     | courseClassTime     |String| Y | **课程**上课时间描述|
     | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li></ul>|
+    | publishTime     |String| Y | 发布时间|
     | banner     |Boolean|  | 是否Banner|
     | favorite     |Boolean|  | 是否收藏|
     | comment     |Boolean|  | 是否评论|
