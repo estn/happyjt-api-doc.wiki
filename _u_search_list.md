@@ -28,8 +28,9 @@
         "data":[
             {
                 "targetId":1,
-                "sourceType":"ARTICLE",
-                "title":"巩固机构改革成果",
+                "sourceType":"SERVE",
+                "subSourceType":"ACTIVITY",
+                "title":"图书馆使用",
                 "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png"
             }
         ]
@@ -42,5 +43,6 @@
     | ------    |------| ---       |------       |
     | targetId   |Long|   | 目标ID |
     | sourceType   |String|   | 搜索结果类型<ul><li>ARTICLE 文章</li><li>SERVE 服务</li><li>JOB 招聘</li></ul> |
+    | subSourceType   |String|   | 子类型<ul><li>ACTIVITY 活动</li><li>COURSE 课程</li><li>ANNOUNCEMENT 公告</li><li>NEWS 新闻</li></ul> |
     | title   |String|   | 标题 |
     | thumbnail   |String|   | 缩略图 |

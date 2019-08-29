@@ -28,6 +28,7 @@
   * [2.2.6 取消预订](_u_booking_cancel)
   * [2.2.7 预订列表](_u_booking_list)
   * [2.2.8 签到列表](_u_sign_list)
+  * [2.2.9 功能中心详情](_u_provider_detail)
 * [**2.3 评论**]()
   * [2.3.1 新增评论](_u_comment_create)
   * [2.3.2 评论列表](_u_comment_list)
