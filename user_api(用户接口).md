@@ -46,3 +46,4 @@
   * [2.7.1 招聘列表](_u_job_list)
   * [2.7.2 发布招聘](_u_job_create)
   * [2.7.3 投递简历](_u_job_deliver)
+  * [2.7.4 招聘详情](_u_job_detail)
