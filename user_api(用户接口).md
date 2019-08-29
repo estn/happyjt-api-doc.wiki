@@ -26,7 +26,7 @@
   * [2.2.4 服务排期](_u_serve_schedule)
   * [2.2.5 预订服务](_u_booking_create)
   * [2.2.6 取消预订](_u_booking_cancel)
-  * [2.2.7 预订列表](_u_booking_list)
+  * [2.2.7 预订列表(我的服务列表)](_u_booking_list)
   * [2.2.8 签到列表](_u_sign_list)
   * [2.2.9 功能中心详情](_u_provider_detail)
 * [**2.3 评论**]()
