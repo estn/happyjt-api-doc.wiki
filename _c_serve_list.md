@@ -13,7 +13,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | serveId     |Long| Y | 服务ID|
+    | providerId     |Long| Y | 功能中心ID|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
