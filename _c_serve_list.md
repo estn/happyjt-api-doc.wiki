@@ -3,7 +3,7 @@
 * **功能说明**     
     - 获取评论列表    
 
-* **URL：** https://IP:PORT/customer-api/v1/comment/list
+* **URL：** https://IP:PORT/customer-api/v1/serve/list
 
 * **Authorization：** Y 
 
