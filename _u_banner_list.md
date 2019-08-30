@@ -16,22 +16,17 @@
     ```json
     {
         "code":"ACK.0001",
-        "data":{
-            "pageIndex":1,
-            "pageSize":1,
-            "pageCount":1,
-            "totalCount":1,
-            "domains":[
-                {
-                    "targetId":3,
-                    "sourceType":"ARTICLE",
-                    "title":"巩固机构改革成果 开创全面深化改革新局面",
-                    "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
-                    "sequence":1,
-                    "bannerId":1
-                }
-            ]
-        }
+        "data":[
+            {
+                "targetId":1,
+                "sourceType":"SERVE",
+                "subSourceType":"SERVE_ACTIVITY",
+                "title":"图书馆使用",
+                "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
+                "sequence":1,
+                "bannerId":1
+            }
+        ]
     }
     ```
 
@@ -39,4 +34,4 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | domain   |List<[Banner](_vo_banner)>|   |banner信息 |
+    | data   |List<[Banner](_vo_banner)>|   |banner信息 |
