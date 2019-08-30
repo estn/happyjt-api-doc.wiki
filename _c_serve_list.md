@@ -1,7 +1,7 @@
-## :honeybee: 评论列表
+## :honeybee: 服务列表
 
 * **功能说明**     
-    - 获取评论列表    
+    - 获取服务列表    
 
 * **URL：** https://IP:PORT/customer-api/v1/serve/list
 
