@@ -14,6 +14,7 @@
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
     | providerId     |Long| Y | 功能中心ID|
+    | type     |Integer| Y | 类型<ul><li>1 今天</li><li>2 最近</li><li>3 历史</li></ul>|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
