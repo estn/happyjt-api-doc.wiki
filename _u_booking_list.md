@@ -93,6 +93,7 @@
                 "status":"PROGRESS",
                 "serveTime":"周三 15:00-16:00",
                 "allowedCancel":true,
+                "sign":true,
                 "bookingId":3
             }
         ]
@@ -113,5 +114,6 @@
     | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
     | bookingId   |Long|   | 预订ID |
     | serveTime   |String|   | 时间 |
+    | sign   |Boolean|   | 是否签到<ul><li>true 已签到</li><li>false 未签到</li></ul> 
     | allowedCancel   |Boolean|   | 是否可以取消<ul><li>true 可以取消</li><li>false 不能取消</li></ul> |
 

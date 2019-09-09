@@ -68,7 +68,7 @@
     | courseBookStartTime     |Date| Y | **课程**预约开始时间|
     | courseBookEndTime     |Date| Y | **课程**预约结束时间|
     | courseClassTime     |String| Y | **课程**上课时间描述|
-    | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li></ul>|
+    | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li><li>OFFLINE 下架</li><li>EXPIRED 已过期</li></ul>|
     | publishTime     |String| Y | 发布时间|
     | banner     |Boolean|  | 是否Banner|
     | favorite     |Boolean|  | 是否收藏|
