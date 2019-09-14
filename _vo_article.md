@@ -18,6 +18,7 @@
         "publishTime":"2019-07-08 22:19:04",
         "like":false,
         "favorite":false,
+        "read":false,
         "sequence":1,
         "publishStatus":"HAS_PUBLISH",
         "articleId":1
@@ -43,6 +44,7 @@
     | favorite     |Boolean|  | 是否收藏|
     | sequence     |Double|  | 顺序. 越小越靠前|
     | publishStatus     |String|  | 发布状态<ul><li>NONE_PUBLISH 未发布</li><li>HAS_PUBLISH 已发布</li></ul>|
+    | read     |Boolean|  | 是否已读|
     | articleId     |Long|  | 文章ID|
 
 

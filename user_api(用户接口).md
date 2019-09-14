@@ -11,6 +11,7 @@
 * [1.4 Banner列表](_u_banner_list) 
 * [1.5 意见反馈](_u_feedback_create) 
 * [1.6 意见反馈列表](_u_feedback_list) 
+* [1.7 徽章](_u_badge) 
 
 ---
 * [**2.1 用户**]()

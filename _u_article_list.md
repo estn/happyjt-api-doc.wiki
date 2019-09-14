@@ -43,6 +43,7 @@
                     "like":false,
                     "publishStatus":"HAS_PUBLISH",
                     "sequence":1,
+                    "read":true,
                     "articleId":2
                 }
             ]

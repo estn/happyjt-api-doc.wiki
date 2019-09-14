@@ -37,6 +37,7 @@
         "startTime":"2019-08-12 12:00:00",
         "endTime":"2019-10-12 12:00:00",
         "expireTime":"2019-10-12 12:00:00",
+        "read":true,
         "jobId":1
     }
     ```
@@ -63,6 +64,7 @@
     | startTime     |Date|  | 开始时间|
     | endTime     |Date|  | 结束时间|
     | expireTime     |Date|  | 过期时间|
+    | read     |Boolean|  | 是否已读|
     | jobId     |Long|  | 招聘ID|
 
 
