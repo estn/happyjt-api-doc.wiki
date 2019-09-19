@@ -12,6 +12,7 @@
 * [1.5 意见反馈](_u_feedback_create) 
 * [1.6 意见反馈列表](_u_feedback_list) 
 * [1.7 徽章](_u_badge) 
+* [1.8 用户消息列表](_u_message_list) 
 
 ---
 * [**2.1 用户**]()
