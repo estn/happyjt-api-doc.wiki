@@ -3,7 +3,7 @@
 * **功能说明**     
     - 用户的预订列表  
 
-* **URL：** https://IP:PORT/user-api/v1/booking/list
+* **URL：** https://IP:PORT/user-api/v1/sign/list
 
 * **Authorization：** Y 
 
