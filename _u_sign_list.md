@@ -15,6 +15,7 @@
     | ------  | ------ | ------   | ------        |
     | userId     |Long| Y |用户ID |
     | serveId     |Long| N |服务ID |
+    | bookingId     |Long| N |预订ID |
     | startTime     |Date|  | 开始时间|
     | endTime     |Date|  | 结束时间|
     | pageIndex     |Integer| Y | |
