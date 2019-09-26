@@ -1,7 +1,7 @@
 ## :whale: 签到列表
 
 * **功能说明**     
-    - 用户的预订列表  
+    - 用户的签到列表  
 
 * **URL：** https://IP:PORT/user-api/v1/sign/list
 
