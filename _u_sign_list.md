@@ -15,7 +15,8 @@
     | ------  | ------ | ------   | ------        |
     | userId     |Long| Y |用户ID |
     | serveId     |Long| N |服务ID |
-    | serveType     |String| Y |服务类型 <ul><li>ACTIVITY 服务</li><li>COURSE 课程</li></ul> |
+    | startTime     |Date|  | 开始时间|
+    | endTime     |Date|  | 结束时间|
     | pageIndex     |Integer| Y | |
     | pageSize     |Integer| Y | |
 
