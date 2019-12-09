@@ -52,10 +52,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | user |[User](_vo_user)|   | 用户信息 |
-    | scheduleStartTime   |Date|   |排期开始时间  |
-    | scheduleEndTime   |Date|   |排期结束时间  |
-    | sign   |Boolean|   |是否签到  |
-    | status   |String|   | 预订状态<ul><li>PROGRESS 进行中</li><li>CANCEL_USER 用户主动取消</li><li>CANCEL_ADMIN 管理员主动取消</li></ul> |
-    | signId   |Long|   |签到ID  |
+    | data   |List<[Sign](_vo_sign)>|   |签到信息  |
 
