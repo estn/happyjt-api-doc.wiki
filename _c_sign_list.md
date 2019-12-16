@@ -1,7 +1,7 @@
-## :tiger: 签到列表
+## :tiger: 报名列表
 
 * **功能说明**     
-    - 排期详情签到列表    
+    - 排期报名列表  
 
 * **URL：** https://IP:PORT/customer-api/v1/sign/list
 
