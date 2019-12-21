@@ -23,65 +23,51 @@
     ```json
     {
         "code":"ACK.0001",
-        "data":[
-            {
-                "serve":{
-                    "serveType":"COURSE",
-                    "title":"上下五千年历史讲解",
-                    "thumbnail":"http://localhost:8080/file/happyjt/resources/abcd.png",
-                    "summary":"金堂图书馆,为广大市民开放. 欢迎市民前往",
-                    "detail":"上下五千年历史讲解",
-                    "address":"金茂街288号",
-                    "images":"http://localhost:8080/file/happyjt/resources/abcd.png,http://localhost:8080/file/happyjt/resources/2.png,http://localhost:8080/file/happyjt/resources/3.png",
-                    "totalNumber":100,
-                    "numberPerTimes":1,
-                    "usageTimes":1,
-                    "serveStartTime":"2019-08-01 12:00:00",
-                    "serveEndTime":"2019-09-01 12:00:00",
-                    "activityCancelHours":3,
-                    "activityBookHours":2,
-                    "courseBookStartTime":"2019-07-23 12:00:00",
-                    "courseBookEndTime":"2019-09-01 12:00:00",
-                    "courseClassTime":"每周周一上午9点到12点",
-                    "publishStatus":"HAS_PUBLISH",
-                    "banner":true,
-                    "favorite":false,
-                    "comment":false,
-                    "serveId":2
-                },
-                "scheduleStartTime":"2019-08-07 15:00:00",
-                "scheduleEndTime":"2019-08-07 16:00:00",
-                "status":"PROGRESS",
-                "totalNumber":100,
-                "signNumber":1,
-                "signs":[
-                    {
-                        "user":{
-                            "nickName":"18010558729",
-                            "userNo":"201907252151224062682690",
-                            "qr":"http://localhost:8080/file/happyjt/resources/201907/25/f6/f62bd927f9bb4c74966542c04d1fcafc.png",
-                            "avatarUrl":"http://localhost:8080/file/happyjt/resource/abc.png",
-                            "telephone":"18010558730",
-                            "bind":true,
-                            "name":"李四",
-                            "sex":"MALE",
-                            "birthday":"2000-01-01",
-                            "community":"成龙路社区",
-                            "address":"锦江区成龙路",
-                            "email":"123@qq.com",
-                            "block":false,
-                            "userId":1
-                        },
-                        "scheduleStartTime":"2019-08-07 15:00:00",
-                        "scheduleEndTime":"2019-08-07 16:00:00",
-                        "sign":false,
-                        "status":"PROGRESS",
-                        "signId":9
-                    }
-                ],
-                "scheduleDetailId":1
-            }
-        ]
+        "data":{
+            "pageIndex":1,
+            "pageSize":1,
+            "pageCount":62,
+            "totalCount":62,
+            "domains":[
+                {
+                    "serve":{
+                        "serveType":"ACTIVITY",
+                        "title":"书本阅读、资料查阅、课题研讨等",
+                        "thumbnail":"https://happyjt.cdzzgg.cn/file/resources/201911/26/76/76c4826c75c34288af721b751682ed36.jpg",
+                        "summary":"书本阅读、资料查阅、课题研讨等",
+                        "detail":"场地免费提供供社区居民书",
+                        "address":"金茂街288号",
+                        "images":"https://happyjt.cdzzgg.cn/file/resources/201911/26/5d/5d7c15087eab4c5ab1a46badd4d0d92c.jpg",
+                        "totalNumber":10000,
+                        "numberPerTimes":50,
+                        "usageTimes":1,
+                        "serveStartTime":"2019-11-26 00:00:00",
+                        "serveEndTime":"2020-11-26 23:59:59",
+                        "activityCancelHours":12,
+                        "activityBookHours":4,
+                        "courseBookStartTime":"2019-11-26",
+                        "courseBookEndTime":"2019-11-26",
+                        "courseClassTime":"",
+                        "publishStatus":"HAS_PUBLISH",
+                        "publishTime":"2019-11-26 10:01:00",
+                        "banner":false,
+                        "favorite":false,
+                        "comment":false,
+                        "serveId":54
+                    },
+                    "scheduleStartTime":"2019-12-20 09:00:00",
+                    "scheduleEndTime":"2019-12-20 20:00:00",
+                    "status":"PROGRESS",
+                    "totalNumber":10000,
+                    "bookingNumber":0,
+                    "signNumber":0,
+                    "signs":[
+
+                    ],
+                    "scheduleDetailId":2123
+                }
+            ]
+        }
     }
 
 
